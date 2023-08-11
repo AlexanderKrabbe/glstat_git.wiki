@@ -1,1 +1,1 @@
-This is the footer?
+To see different statistics of Greenland the reader is refered to https://bank.stat.gl/pxweb/da/Greenland/
