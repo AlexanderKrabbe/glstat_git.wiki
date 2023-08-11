@@ -1,1 +1,1 @@
-Data is retrieved from these sources
+To retrived data at stat_gl use the R package [statgl](https://github.com/StatisticsGreenland/statgl) developed and maintained by [Emil Malta](https://github.com/emilmalta)
